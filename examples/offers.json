@@ -1,0 +1,51 @@
+[
+  {
+    "Year": 2027,
+    "Model": "Summit",
+    "Trim": "Touring",
+    "MSRP": 38250,
+    "Starting_MSRP": 32450,
+    "Lease_Payment": 329,
+    "Lease_Term": 36,
+    "Lease_Down": 2999,
+    "Lease_Offer_End_Date": "2027-12-31",
+    "APR": 0.029,
+    "APR_Term": 60,
+    "APR_Offer_End_Date": "2027-12-31",
+    "Lease_Disclaimer_Full": "FICTIONAL SAMPLE ONLY. $329 per month for 36 months; $2,999 total due at signing. Not an available offer.",
+    "APR_Disclaimer_Full": "FICTIONAL SAMPLE ONLY. 2.9% APR for 60 months. Not an available offer."
+  },
+  {
+    "Year": 2026,
+    "Model": "Summit",
+    "Trim": "Touring",
+    "MSRP": 36500,
+    "Starting_MSRP": 30950,
+    "APR": 0,
+    "APR_Term": 48,
+    "APR_Offer_End_Date": "2027-12-31",
+    "APR_Disclaimer_Full": "FICTIONAL SAMPLE ONLY. 0% APR for 48 months. Not an available offer."
+  },
+  {
+    "Year": 2027,
+    "Model": "Metro",
+    "Trim": "Select",
+    "MSRP": 26750,
+    "Starting_MSRP": 23950,
+    "Lease_Payment": 249,
+    "Lease_Term": 36,
+    "Lease_Down": 1999,
+    "Lease_Offer_End_Date": "2027-12-31",
+    "Lease_Disclaimer_Full": "FICTIONAL SAMPLE ONLY. $249 per month for 36 months; $1,999 total due at signing. Not an available offer."
+  },
+  {
+    "Year": 2027,
+    "Model": "Voyager",
+    "Trim": "Premium",
+    "MSRP": 45950,
+    "Starting_MSRP": 41250,
+    "Customer_Bonus": 1250,
+    "Bonus_Offer_End_Date": "2027-12-31",
+    "Bonus_Disclaimer_Full": "FICTIONAL SAMPLE ONLY. $1,250 customer bonus. Not an available offer."
+  }
+]

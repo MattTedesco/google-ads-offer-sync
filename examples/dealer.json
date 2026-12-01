@@ -1,0 +1,18 @@
+{
+  "Dealer_Name": "Example Motors",
+  "City": "Example City",
+  "Make": "Example",
+  "Make_Short_Name": "Example",
+  "Sales_Event": "",
+  "Homepage": "https://dealer.example/",
+  "Ad_Group_To_Model": {
+    "New_Summit": "Summit",
+    "New_Metro": "Metro",
+    "New_Voyager": "Voyager"
+  },
+  "Model_URLs": {
+    "Summit": "https://dealer.example/summit-offers/",
+    "Metro": "https://dealer.example/metro-offers/",
+    "Voyager": "https://dealer.example/voyager-offers/"
+  }
+}

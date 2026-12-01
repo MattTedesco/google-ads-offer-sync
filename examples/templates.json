@@ -1,0 +1,24 @@
+{
+  "fixed_headlines": [
+    "{Year} {Model} Offers",
+    "Explore {Model}",
+    "Shop Example Motors"
+  ],
+  "dynamic_headlines": [
+    "Lease For {Lease_Payment}/Mo",
+    "{APR} APR For {APR_Term} Months",
+    "Starting At {MSRP}",
+    "{Customer_Bonus} Customer Bonus",
+    "{Sales_Event} Savings",
+    "View {Model} Inventory"
+  ],
+  "fixed_descriptions": [
+    "Explore the {Year} {Model} at {Dealer_Name}. View details and availability.",
+    "Compare model features, explore inventory and review offer terms."
+  ],
+  "dynamic_descriptions": [
+    "Lease: {Lease_Payment}/mo for {Lease_Term} mos. {Down_Payment} total due. Ends {Lease_Offer_End_Date}. Terms apply.",
+    "Finance at {APR} APR for {APR_Term} months. Ends {APR_Offer_End_Date}. Terms apply.",
+    "Explore {Customer_Bonus} in customer bonus savings. Review eligibility and terms."
+  ]
+}
